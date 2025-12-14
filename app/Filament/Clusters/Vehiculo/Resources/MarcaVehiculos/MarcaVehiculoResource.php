@@ -42,7 +42,7 @@ class MarcaVehiculoResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            \App\Filament\Clusters\Vehiculo\Resources\MarcaVehiculos\RelationManagers\ModeloVehiculosRelationManager::class,
         ];
     }
 
