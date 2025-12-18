@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Filament\Clusters\Productos\Resources\ListaPrecios\Pages;
+
+use App\Filament\Clusters\Productos\Resources\ListaPrecios\ListaPrecioResource;
+use Filament\Actions\CreateAction;
+use Filament\Resources\Pages\ListRecords;
+
+class ListListaPrecios extends ListRecords
+{
+    protected static string $resource = ListaPrecioResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            CreateAction::make(),
+        ];
+    }
+}

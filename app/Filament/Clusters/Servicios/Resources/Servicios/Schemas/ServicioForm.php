@@ -103,7 +103,15 @@ class ServicioForm
                                     ->relationship('divisa', 'codigo')
                                     ->default(1) // Asumiendo que 1 = PEN
                                     ->required()
-                                    ->preload(),
+                                    ->preload()
+                                    ->createOptionForm([                // modal rápido
+                                        TextInput::make('codigo')
+                                            ->label('Código ISO (USD, MXN…)'),
+                                        TextInput::make('nombre')
+                                            ->label('Nombre de la divisa'),
+                                        TextInput::make('simbolo')
+                                            ->label('Símbolo ($, €, ₡ …)'),
+                                    ]),
                             ])
                             ->columns(3)
                             ->defaultItems(1)
